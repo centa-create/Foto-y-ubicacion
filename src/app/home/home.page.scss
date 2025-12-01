@@ -1,0 +1,117 @@
+#container {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+#container h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+#container h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+  margin-bottom: 20px;
+
+  color: var(--ion-color-medium);
+
+  margin: 0;
+}
+
+.photo-preview img {
+  border-radius: 8px;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+}
+
+// Responsive design
+@media (max-width: 576px) {
+  #container {
+    padding: 10px;
+    max-width: 100%;
+  }
+
+  #container h1 {
+    font-size: 20px;
+  }
+
+  ion-grid {
+    padding: 0;
+  }
+
+  ion-col {
+    padding: 4px;
+  }
+
+  ion-button {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 768px) {
+  #container {
+    max-width: 800px;
+  }
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: var(--ion-color-medium);
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+ion-card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+ion-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+ion-button {
+  --border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: scale(1.05);
+}
